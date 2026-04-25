@@ -706,8 +706,8 @@ class HZCGUI:
 			if len(parts) >= 2 and parts[0] == 'CHR':
 				role = parts[1]
 				# 解析服装和动作信息
-				# 文件名格式示例: CHR_つかさ_喜_夏制服_通常
-				# parts[0]=CHR, parts[1]=角色名, parts[2]=表情类型, parts[3]=服装, parts[4]=动作版本
+				# 文件名格式示例: CHR_つかさ_夏制服_喜_通常
+				# parts[0]=CHR, parts[1]=角色名, parts[2]=服装, parts[3]=表情类型, parts[4]=动作版本
 				if len(parts) >= 4:
 					outfit = parts[3]  # 服装类型（如：夏制服、夏私服、水着）
 				else:
